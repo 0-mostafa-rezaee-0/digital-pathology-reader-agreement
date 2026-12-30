@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reader-agreement"
+version = "0.2.0"
+description = "Compare a digital pathology score with several human readers"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "statsmodels>=0.14", "pingouin>=0.5", "krippendorff>=0.7", "openpyxl>=3.1", "matplotlib>=3.8", "ruff>=0.6"]
+
+[project.scripts]
+reader-agreement = "reader_agreement.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/make_report.py" = ["E501"]

@@ -1,0 +1,27 @@
+{
+  "note": "Simulated counts. Margin 1 cell. At a true index of -1 a pass is a mistake.",
+  "rows": [
+    {
+      "true_index": -1.0,
+      "algorithm_factor": 1.409043401479721,
+      "readers": 11,
+      "cases": 105,
+      "studies": 2000,
+      "covered_cases_only": 0.6495,
+      "covered_with_readers": 0.942,
+      "passed_cases_only": 0.21,
+      "passed_with_readers": 0.03
+    },
+    {
+      "true_index": 0.0,
+      "algorithm_factor": 1.2164739072322845,
+      "readers": 11,
+      "cases": 105,
+      "studies": 2000,
+      "covered_cases_only": 0.642,
+      "covered_with_readers": 0.941,
+      "passed_cases_only": 0.7155,
+      "passed_with_readers": 0.358
+    }
+  ]
+}

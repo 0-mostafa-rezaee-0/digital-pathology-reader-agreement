@@ -1,0 +1,211 @@
+place,slide,p01,p02,p03,p04,p05,p06,p07,p08,p09,p10,p11,cells_per_1000um2
+epithelium,07iz,3,0,1,3,1,1,2,2,2,1,0,0.3060
+epithelium,1270,1,1,0,2,0,1,1,0,1,2,1,1.8059
+epithelium,17eb,1,1,1,2,2,2,2,2,2,1,1,1.9966
+epithelium,1n0m,1,0,1,2,1,1,2,2,1,1,0,1.2526
+epithelium,1p7g,0,0,0,0,0,0,0,0,1,1,0,0.4189
+epithelium,29bb,0,0,1,2,1,1,1,0,1,1,0,1.6344
+epithelium,2jd6,1,1,1,2,1,0,2,1,1,0,1,3.8892
+epithelium,2yla,1,1,0,2,1,0,0,1,1,2,0,1.2502
+epithelium,3o45,0,0,0,1,1,1,1,0,1,2,0,1.3396
+epithelium,44i9,2,2,2,3,2,1,3,2,3,3,2,4.3149
+epithelium,4ot1,0,0,0,1,0,1,1,1,0,1,0,0.8174
+epithelium,4srh,0,0,0,0,0,0,0,0,1,0,0,1.4982
+epithelium,4tls,0,0,1,1,0,0,1,0,1,1,0,1.0612
+epithelium,523c,0,0,0,1,0,0,0,0,1,0,1,0.6460
+epithelium,5ief,2,2,2,3,3,2,2,2,2,1,2,1.7058
+epithelium,5u8r,1,0,1,2,3,1,1,1,1,1,1,3.7517
+epithelium,6897,0,1,0,2,0,1,1,1,1,1,0,2.4159
+epithelium,6m8z,0,0,0,1,1,1,1,0,1,1,0,2.0506
+epithelium,6mj7,3,1,2,3,3,3,3,3,3,3,3,4.6779
+epithelium,6pax,0,1,0,2,0,1,2,1,1,1,1,1.5059
+epithelium,7fcg,1,1,2,3,2,0,2,2,2,2,2,3.6938
+epithelium,8jky,0,0,0,0,0,1,0,0,0,1,0,4.1597
+epithelium,8qr9,2,2,3,3,3,2,3,3,3,3,3,4.3852
+epithelium,8wv2,0,0,0,2,2,1,2,1,0,0,1,0.7622
+epithelium,8z4k,1,0,1,2,2,1,2,1,1,2,1,1.9361
+epithelium,912o,0,0,0,1,0,0,1,0,1,0,2,1.7876
+epithelium,96e4,2,2,2,3,2,2,2,2,2,2,2,1.9379
+epithelium,9l6y,0,0,0,1,1,0,0,0,1,1,0,1.7197
+epithelium,9nw2,1,1,1,2,1,1,2,1,1,1,1,3.0480
+epithelium,9ou5,2,0,1,3,3,2,2,2,2,2,1,3.3865
+epithelium,a826,3,3,2,3,3,3,3,3,2,3,2,7.0152
+epithelium,afb1,0,0,0,0,0,0,0,0,0,0,0,0.7486
+epithelium,aiye,2,2,3,3,3,2,3,3,3,2,3,2.5846
+epithelium,an6h,1,1,1,3,3,2,1,2,2,1,2,0.9233
+epithelium,b1vf,0,0,1,2,0,1,1,1,2,2,2,2.7963
+epithelium,bg38,0,1,0,2,1,2,1,1,2,2,1,1.7480
+epithelium,bnaw,0,0,0,2,1,1,1,1,1,0,1,3.8613
+epithelium,bosb,2,1,1,3,3,1,2,3,3,1,1,3.3694
+epithelium,bsl6,3,3,3,3,3,3,3,3,3,3,3,6.2436
+epithelium,cf7s,2,2,2,3,2,1,3,2,3,2,2,3.8898
+epithelium,ckd0,1,1,1,2,2,1,2,2,2,1,1,3.1041
+epithelium,cyff,0,0,0,1,0,0,1,0,1,1,1,1.3627
+epithelium,cz2e,1,1,1,2,1,1,2,1,2,1,1,3.7623
+epithelium,czor,1,1,1,3,3,2,2,3,3,2,2,4.0957
+epithelium,d194,1,1,1,2,2,2,1,1,2,2,0,3.5942
+epithelium,d7zt,1,3,3,3,3,3,3,3,3,3,3,5.1093
+epithelium,dda8,0,0,0,0,0,0,0,0,1,0,0,0.8466
+epithelium,dsk5,0,0,0,2,2,0,1,1,1,1,1,1.2742
+epithelium,eq0g,1,2,1,3,2,1,2,2,3,2,2,5.2031
+epithelium,ery3,0,1,0,2,0,0,1,0,1,0,1,1.9073
+epithelium,ex5e,1,0,0,1,1,1,1,0,1,1,1,1.6035
+epithelium,f3v8,0,0,0,1,0,0,0,0,0,0,0,0.1500
+epithelium,f8tg,3,2,1,2,3,1,2,2,2,2,2,3.2224
+epithelium,ff7f,3,3,3,3,3,3,3,3,3,2,3,2.1906
+epithelium,frs3,2,0,0,2,2,2,2,2,2,1,2,1.3827
+epithelium,gvop,1,1,1,3,3,2,1,2,2,2,1,2.9639
+epithelium,gvtn,1,1,1,3,1,1,2,0,2,1,2,1.4782
+epithelium,ha62,2,1,1,2,1,1,2,1,2,2,1,5.1133
+epithelium,hb98,1,1,1,2,2,1,2,2,2,2,2,4.0178
+epithelium,hcrp,3,2,2,3,3,2,3,2,3,3,2,2.7131
+epithelium,hk5b,2,1,2,3,3,2,2,1,2,2,1,0.7561
+epithelium,hren,2,1,1,3,2,2,1,3,2,2,3,2.7152
+epithelium,iaoh,2,0,1,2,2,1,0,1,1,1,1,1.0721
+epithelium,jm1v,1,0,0,2,0,2,1,1,1,1,1,2.9101
+epithelium,jnjn,3,2,2,3,3,2,3,3,3,3,3,3.8468
+epithelium,k6tm,2,1,0,2,2,1,2,2,2,3,1,4.2244
+epithelium,knxh,2,2,2,3,3,2,3,3,2,2,3,6.8515
+epithelium,l2bs,2,1,1,2,2,1,2,1,2,3,1,4.2367
+epithelium,l4nq,1,1,0,2,2,1,2,1,2,1,1,2.8067
+epithelium,l6k1,0,0,0,0,0,0,0,0,0,0,0,0.6569
+epithelium,l757,0,0,0,2,1,0,0,1,1,1,1,2.3780
+epithelium,l82u,2,1,1,3,3,2,1,1,2,2,2,2.1994
+epithelium,liyk,2,1,3,3,2,2,1,3,3,1,2,5.8907
+epithelium,lpxa,2,2,2,3,2,2,2,2,2,3,3,3.5191
+epithelium,lstn,1,0,0,2,2,1,1,1,2,2,1,3.3684
+epithelium,m4eb,2,1,2,2,3,2,2,2,2,3,2,3.4461
+epithelium,m4k3,3,3,2,3,3,3,3,3,3,2,2,1.2383
+epithelium,m4y9,1,1,0,2,2,1,1,1,2,2,2,1.5038
+epithelium,m62h,1,1,1,2,1,1,1,2,2,2,1,3.3182
+epithelium,n0av,2,0,2,3,3,2,2,3,3,3,3,8.9372
+epithelium,n4rt,0,0,0,1,1,0,0,0,1,0,1,1.8071
+epithelium,nexn,0,1,0,2,1,0,1,1,2,2,1,3.5206
+epithelium,nnfg,3,1,1,2,2,1,2,2,3,2,2,1.7405
+epithelium,oe3j,0,0,0,0,0,0,0,0,0,0,1,1.5939
+epithelium,ohjb,1,0,0,1,1,0,1,2,2,2,1,1.8269
+epithelium,p82b,1,1,1,2,1,1,2,1,2,1,2,1.5761
+epithelium,pbc4,2,1,2,3,1,1,2,2,3,1,3,1.7647
+epithelium,pqbc,2,1,2,2,1,1,2,1,2,1,2,1.5334
+epithelium,q1ip,1,1,1,3,2,1,1,2,2,2,1,4.1458
+epithelium,r7xy,1,0,1,2,2,2,1,2,2,2,2,1.4903
+epithelium,rjd2,1,1,1,2,1,1,1,2,1,1,2,3.2162
+epithelium,rvsv,0,0,0,1,0,1,0,0,1,0,1,1.5413
+epithelium,s61a,0,0,1,2,0,1,0,1,1,2,2,5.2581
+epithelium,se4e,1,1,1,2,1,1,1,1,2,2,1,4.2197
+epithelium,syy8,2,2,2,3,2,2,2,3,3,3,3,3.3791
+epithelium,tqzo,1,1,1,2,1,1,1,1,2,2,1,3.2807
+epithelium,ubm1,0,0,0,0,0,0,0,0,1,1,1,0.4932
+epithelium,v1mf,2,1,2,3,2,2,2,2,3,3,3,2.7477
+epithelium,v38m,0,0,1,2,1,0,0,1,1,1,1,2.3896
+epithelium,wwvl,2,2,3,3,2,1,2,2,2,3,1,3.4813
+epithelium,xi8w,2,2,2,2,2,1,1,2,2,2,1,3.9520
+epithelium,ycf5,2,2,2,3,1,1,3,3,2,2,1,4.5252
+epithelium,yphx,2,1,1,2,1,1,0,2,2,2,1,2.0175
+epithelium,yxek,1,2,3,3,3,2,2,3,3,2,2,3.3503
+epithelium,z0ew,1,1,0,2,1,1,1,1,2,1,1,0.6681
+lamina propria,07iz,1,1,2,2,2,1,1,1,1,1,1,1.5961
+lamina propria,1270,1,0,1,1,1,1,2,1,1,2,1,6.6123
+lamina propria,17eb,1,1,1,1,2,1,1,1,1,2,1,5.0778
+lamina propria,1n0m,1,2,1,2,1,1,2,1,1,2,1,3.0168
+lamina propria,1p7g,1,2,2,1,2,0,1,2,2,2,2,2.4298
+lamina propria,29bb,0,0,1,1,1,1,1,0,0,1,1,4.2406
+lamina propria,2jd6,1,2,1,1,1,1,2,1,1,1,1,9.7804
+lamina propria,2yla,3,3,3,3,3,1,3,3,2,3,3,10.2043
+lamina propria,3o45,0,1,1,1,2,1,1,0,0,2,0,2.6821
+lamina propria,44i9,1,1,1,1,3,1,2,2,2,3,2,12.6285
+lamina propria,4ot1,2,2,2,2,1,2,2,1,0,3,2,3.6230
+lamina propria,4srh,0,0,1,0,0,0,1,1,0,1,1,3.0515
+lamina propria,4tls,0,0,0,0,1,0,0,0,0,1,0,2.3697
+lamina propria,523c,1,1,1,1,2,1,2,1,1,1,2,4.5858
+lamina propria,5ief,1,2,1,1,2,1,2,2,1,2,2,4.6107
+lamina propria,5u8r,0,0,0,0,3,1,1,0,0,1,0,7.2749
+lamina propria,6897,0,1,1,1,1,1,1,1,1,3,1,7.6934
+lamina propria,6m8z,0,1,0,0,1,1,1,0,0,1,0,5.4010
+lamina propria,6mj7,2,3,3,3,3,3,3,3,3,3,3,10.7259
+lamina propria,6pax,1,1,1,1,1,1,1,1,0,2,1,3.3604
+lamina propria,7fcg,0,0,0,0,0,0,0,0,0,2,1,6.4231
+lamina propria,8jky,2,2,2,2,3,1,3,3,2,2,3,9.5427
+lamina propria,8qr9,1,1,2,1,2,1,2,2,1,3,2,9.7932
+lamina propria,8wv2,0,1,1,1,2,1,1,1,0,1,1,3.0829
+lamina propria,8z4k,1,2,2,2,3,2,2,2,2,3,3,8.2601
+lamina propria,912o,2,1,1,2,2,1,2,3,2,3,2,10.5990
+lamina propria,96e4,1,2,2,1,2,1,1,2,2,2,2,7.7590
+lamina propria,9l6y,1,1,2,1,1,1,1,1,1,2,1,8.3304
+lamina propria,9nw2,0,0,1,0,0,1,1,0,0,1,1,4.9629
+lamina propria,9ou5,1,1,1,1,2,2,2,1,1,2,2,6.7081
+lamina propria,a826,2,2,2,2,3,2,2,2,2,3,2,13.5578
+lamina propria,afb1,2,2,2,2,2,0,2,1,0,1,2,1.2051
+lamina propria,aiye,3,2,3,3,3,3,3,3,3,3,3,7.5099
+lamina propria,an6h,1,1,2,1,2,2,1,1,1,2,2,4.1083
+lamina propria,b1vf,1,1,1,2,2,1,2,2,2,3,2,9.3659
+lamina propria,bg38,2,2,2,1,3,2,2,2,2,3,2,5.1696
+lamina propria,bnaw,1,0,1,0,1,0,1,1,1,1,1,6.9627
+lamina propria,bosb,2,2,2,3,3,2,2,3,3,3,2,13.4470
+lamina propria,bsl6,3,3,3,3,3,3,3,3,3,3,3,18.8003
+lamina propria,cf7s,1,0,0,0,1,1,1,1,1,1,1,4.8952
+lamina propria,ckd0,1,0,1,0,2,1,2,1,1,2,2,5.5369
+lamina propria,cyff,0,1,0,0,1,1,1,0,1,2,2,3.8700
+lamina propria,cz2e,0,0,0,0,0,1,0,0,0,1,0,2.6986
+lamina propria,czor,1,1,1,1,3,2,1,3,2,2,2,7.6608
+lamina propria,d194,1,1,1,2,2,2,2,2,2,2,1,9.0956
+lamina propria,d7zt,3,2,3,3,3,3,3,3,3,3,3,12.7965
+lamina propria,dda8,0,0,0,0,0,1,1,0,0,1,1,3.0266
+lamina propria,dsk5,0,1,1,1,2,1,2,2,1,3,1,5.4891
+lamina propria,eq0g,0,1,0,1,2,1,2,1,1,2,1,6.3925
+lamina propria,ery3,1,0,1,1,1,1,2,2,1,1,2,5.5187
+lamina propria,ex5e,1,1,1,2,1,1,2,1,1,2,1,3.9855
+lamina propria,f3v8,0,1,1,1,1,1,2,1,0,2,0,1.5376
+lamina propria,f8tg,2,1,1,1,2,2,3,2,2,3,2,8.3518
+lamina propria,ff7f,2,1,2,2,3,2,1,2,3,3,3,3.2804
+lamina propria,frs3,1,1,1,1,2,2,2,3,1,2,2,2.8077
+lamina propria,gvop,1,1,1,1,1,2,1,1,1,2,1,6.3359
+lamina propria,gvtn,2,2,2,2,2,1,2,2,2,3,3,7.3635
+lamina propria,ha62,1,1,1,1,2,1,1,1,2,1,1,7.5296
+lamina propria,hb98,2,2,2,1,2,1,3,3,1,2,2,9.2160
+lamina propria,hcrp,1,1,1,1,2,2,1,1,2,2,1,3.1460
+lamina propria,hk5b,1,1,1,1,2,1,2,2,1,2,1,2.7221
+lamina propria,hren,3,2,3,3,3,3,3,3,3,3,3,10.4136
+lamina propria,iaoh,1,1,1,2,1,2,1,1,0,1,2,2.5485
+lamina propria,jm1v,2,2,3,3,3,2,3,3,3,3,3,17.7126
+lamina propria,jnjn,2,2,3,3,3,2,3,3,3,3,3,10.3460
+lamina propria,k6tm,0,1,1,2,2,1,1,2,1,2,1,6.2235
+lamina propria,knxh,1,0,1,1,2,2,2,2,1,2,2,8.6704
+lamina propria,l2bs,1,0,1,1,2,1,2,2,1,2,2,8.3776
+lamina propria,l4nq,0,1,1,1,1,2,1,1,1,2,1,6.6696
+lamina propria,l6k1,0,0,0,0,0,1,1,1,0,1,0,3.8655
+lamina propria,l757,0,0,1,0,1,1,1,2,1,2,1,6.6011
+lamina propria,l82u,1,2,3,2,3,2,2,2,2,3,2,7.1767
+lamina propria,liyk,1,1,2,2,2,2,2,3,2,3,2,15.5736
+lamina propria,lpxa,0,1,1,1,0,2,1,0,1,1,1,3.2474
+lamina propria,lstn,1,1,1,2,1,2,2,2,1,2,2,7.7068
+lamina propria,m4eb,1,1,1,1,2,2,2,2,1,2,1,7.6824
+lamina propria,m4k3,1,1,2,2,2,2,3,3,2,3,2,5.3875
+lamina propria,m4y9,1,1,1,1,2,1,2,2,1,2,2,4.0745
+lamina propria,m62h,2,2,2,2,3,1,3,3,3,3,3,10.2412
+lamina propria,n0av,2,2,2,2,3,2,3,3,3,3,3,18.2586
+lamina propria,n4rt,2,1,1,1,2,0,2,3,2,2,2,12.2750
+lamina propria,nexn,1,0,1,0,2,0,1,2,2,3,2,10.2615
+lamina propria,nnfg,2,1,2,1,3,1,2,3,3,3,3,5.5033
+lamina propria,oe3j,0,0,2,1,3,0,1,3,0,2,2,4.4600
+lamina propria,ohjb,2,1,1,1,3,0,2,3,2,3,2,6.6883
+lamina propria,p82b,1,1,2,2,1,2,2,2,1,2,2,5.4965
+lamina propria,pbc4,2,2,2,2,3,1,3,3,3,3,3,7.3997
+lamina propria,pqbc,1,0,1,0,1,1,1,1,1,2,1,3.7010
+lamina propria,q1ip,1,0,1,2,2,1,2,2,1,2,2,7.1738
+lamina propria,r7xy,1,1,2,1,1,1,2,2,2,2,2,3.7812
+lamina propria,rjd2,0,1,1,1,1,1,1,1,0,2,1,4.4238
+lamina propria,rvsv,1,2,2,2,3,2,2,2,2,3,2,11.1356
+lamina propria,s61a,2,1,2,1,2,1,2,1,2,2,2,8.6798
+lamina propria,se4e,0,1,0,0,0,1,1,0,1,1,1,6.7511
+lamina propria,syy8,2,2,3,3,3,3,2,3,3,3,3,8.4854
+lamina propria,tqzo,1,1,1,1,1,1,2,1,2,3,2,4.8258
+lamina propria,ubm1,1,1,1,1,1,1,2,2,1,2,2,2.0294
+lamina propria,v1mf,3,3,3,3,3,2,3,3,3,3,3,13.4941
+lamina propria,v38m,0,0,1,1,1,0,1,1,0,2,1,6.8202
+lamina propria,wwvl,1,1,2,1,2,1,2,2,2,3,2,7.2417
+lamina propria,xi8w,2,2,3,2,2,2,3,3,2,3,2,12.3025
+lamina propria,ycf5,0,0,1,0,2,1,1,1,1,2,1,7.4828
+lamina propria,yphx,1,2,3,2,2,2,2,3,2,3,2,8.1620
+lamina propria,yxek,2,2,3,3,3,2,3,3,3,3,3,11.3339
+lamina propria,z0ew,1,1,2,1,1,1,1,2,1,2,2,2.3380

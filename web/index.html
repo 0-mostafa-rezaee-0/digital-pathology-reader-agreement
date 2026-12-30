@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reader agreement: is the algorithm one more reader?</title>
+  <meta name="description" content="Compare a digital pathology score with several human readers, in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="banner"><strong>Research and teaching demo.</strong> Not a medical device and not a
+    diagnosis. Your table stays in this browser.</p>
+  <main>
+    <header>
+      <h1>Is the algorithm one more reader?</h1>
+      <p>A digital score is often tested against one pathologist. But pathologists differ from each
+        other. This page measures how much, and then asks a fairer question: if one reader were
+        swapped for the algorithm, would anyone notice?</p>
+    </header>
+
+    <section aria-labelledby="h1">
+      <h2 id="h1">1. Choose a table</h2>
+      <p>One row per case, one column per reader. Start with an example, or bring your own.</p>
+      <div id="examples" class="buttons" role="group" aria-label="Examples"></div>
+      <p id="exampleText"></p>
+      <details id="own">
+        <summary>Paste or upload your own table</summary>
+        <p>Use commas, semicolons or tabs, with column names in the first row. Leave a cell empty if
+          a reader skipped the case. Remove names and record numbers first.</p>
+        <label for="text">Table</label>
+        <textarea id="text" rows="8" spellcheck="false"></textarea>
+        <div class="row">
+          <button id="useText" type="button" class="primary">Use this table</button>
+          <label class="file">Or open a file
+            <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv"></label>
+        </div>
+      </details>
+      <div class="controls">
+        <label for="seat">Who sits in the algorithm's seat?<select id="seat"></select></label>
+        <label for="cluster">Cases that belong together (slide, patient)<select id="cluster"></select></label>
+        <label for="kind">The scores are<select id="kind">
+          <option value="categories">categories, in order</option>
+          <option value="numbers">numbers on a scale</option></select></label>
+        <label for="cutoff">Look at<select id="cutoff"></select></label>
+        <label for="margin"><span id="marginLabel"></span>
+          <output id="marginValue" for="margin"></output>
+          <input id="margin" type="range"></label>
+      </div>
+      <details id="columns">
+        <summary>Choose the reader columns</summary>
+        <div id="readerBoxes" class="boxes"></div>
+      </details>
+      <p id="problem" class="problem" role="alert" hidden></p>
+      <p id="tableText" class="lead" aria-live="polite"></p>
+    </section>
+
+    <div id="answers">
+      <section aria-labelledby="h2">
+        <h2 id="h2">2. Do the readers agree with each other?</h2>
+        <p id="readersText" class="verdict"></p>
+        <dl id="readersTiles" class="tiles"></dl>
+        <figure>
+          <figcaption id="readersCaption"></figcaption>
+          <div id="readersChart"></div>
+          <p id="readersLegend" class="legend"></p>
+        </figure>
+        <details><summary>All agreement numbers</summary>
+          <div class="scroll"><table id="agreementTable"></table></div>
+          <p id="agreementNote"></p></details>
+      </section>
+
+      <section aria-labelledby="h3">
+        <h2 id="h3">3. Is this one more reader?</h2>
+        <p>Compare two rates: how often a pair of readers agrees, and how often the candidate agrees
+          with a reader. The difference is the <strong>index</strong>. Zero means that the swap
+          changes nothing. Below zero, the swap adds disagreement.</p>
+        <p id="seatText" class="verdict"></p>
+        <dl id="seatTiles" class="tiles"></dl>
+        <figure id="seatFigure">
+          <figcaption id="seatCaption"></figcaption>
+          <div id="seatChart"></div>
+          <p class="legend"><span><i class="s1"></i>In the algorithm's seat</span>
+            <span><i class="s0"></i>Each other reader, tested the same way</span></p>
+          <p class="note">Thick line: these readers only. Thin line: also allows for other readers
+            having been asked, and decides the result. Dashed line: the margin.</p>
+        </figure>
+        <details><summary>The same as a table</summary>
+          <div class="scroll"><table id="seatTable"></table></div></details>
+      </section>
+
+      <section id="singleSection" aria-labelledby="h4">
+        <h2 id="h4">4. Against one reader at a time</h2>
+        <p id="singleText" class="verdict"></p>
+        <figure>
+          <figcaption id="singleCaption"></figcaption>
+          <div id="singleChart"></div>
+        </figure>
+        <div id="limits">
+          <label for="partner">Look closer at one reader<select id="partner"></select></label>
+          <figure>
+            <figcaption>Difference against mean (Bland-Altman plot)</figcaption>
+            <div id="limitsChart"></div>
+            <p id="limitsText"></p>
+          </figure>
+        </div>
+      </section>
+      <p><button id="save" type="button">Download all numbers (JSON)</button></p>
+    </div>
+
+    <section aria-labelledby="h5">
+      <h2 id="h5">5. Three traps</h2>
+      <h3>Agreement stays, kappa falls</h3>
+      <p>Two simulated readers are each right 90% of the time. Only the share of positive cases
+        changes.</p>
+      <div class="controls"><label for="share">Positive cases
+        <output id="shareValue" for="share"></output>
+        <input id="share" type="range" min="1" max="50" step="1" value="50"></label></div>
+      <figure><figcaption>Kappa at each share of positives (calculated)</figcaption>
+        <div id="shareChart"></div></figure>
+      <p id="shareText" class="lead"></p>
+
+      <h3>High correlation, poor agreement</h3>
+      <p>40 simulated cases. The program ranks them almost as the reader does. Now shift or squeeze
+        its scale.</p>
+      <div class="controls">
+        <label for="shift">Shift, in points <output id="shiftValue" for="shift"></output>
+          <input id="shift" type="range" min="-30" max="30" step="1" value="20"></label>
+        <label for="stretch">Stretch <output id="stretchValue" for="stretch"></output>
+          <input id="stretch" type="range" min="0.3" max="1.5" step="0.05" value="0.6"></label>
+      </div>
+      <figure><figcaption>Program against reader (simulated)</figcaption>
+        <div id="scaleChart"></div></figure>
+      <dl id="scaleTiles" class="tiles"></dl>
+
+      <h3>The luck of the panel</h3>
+      <p>Pathologist 10 of the stomach cancer table takes the algorithm's seat. Three of the other
+        fourteen judge whether that is acceptable. Draw a different three.</p>
+      <div class="buttons"><button id="draw" type="button">Draw three readers</button>
+        <button id="drawMany" type="button">Draw 100 times</button></div>
+      <figure><figcaption>Index of the same person against each panel of three (real scores)</figcaption>
+        <div id="panelChart"></div></figure>
+      <p id="panelText" class="lead" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="h6">
+      <h2 id="h6">6. How many cases?</h2>
+      <label for="question">I want to<select id="question"></select></label>
+      <div id="planControls" class="controls"></div>
+      <p id="planText" class="verdict" aria-live="polite"></p>
+      <p id="planNote"></p>
+    </section>
+
+    <section aria-labelledby="h7">
+      <h2 id="h7">What this page cannot tell you</h2>
+      <ul>
+        <li>Agreement is not truth. A whole panel can share a mistake.</li>
+        <li>The margin is a choice. It should be set before anyone sees the scores.</li>
+        <li>Readers who volunteer for a study may not be like the readers who will use the tool.</li>
+        <li>Intervals from few cases, few slides or few readers are rough.</li>
+      </ul>
+    </section>
+    <footer>
+      <p>Stomach cancer scores: Zhu and others, <a href="https://doi.org/10.5281/zenodo.18357643">Zenodo
+        18357643</a>, CC BY 4.0; age and sex removed. Lymphocyte scores: US Food and Drug
+        Administration, High-Throughput Truthing project, <a href="https://doi.org/10.1117/1.JMI.9.4.047501">Elfer
+        and others (2022)</a>, CC0; complete columns selected. Cat slides: Wulcan and Keller, <a href="https://doi.org/10.6019/S-BIAD1129">BioImage
+        Archive S-BIAD1129</a>, CC BY 4.0; marks counted per region. The voice table is simulated.</p>
+    </footer>
+  </main>
+  <div id="tip" role="tooltip" hidden></div>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
